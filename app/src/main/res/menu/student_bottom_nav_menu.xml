@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_dashboard"
+        android:icon="@drawable/ic_home"
+        android:title="Dashboard" />
+
+    <item
+        android:id="@+id/nav_events"
+        android:icon="@drawable/ic_event"
+        android:title="Events" />
+
+    <item
+        android:id="@+id/nav_registrations"
+        android:icon="@drawable/ic_ticket"
+        android:title="My Registrations" />
+
+    <item
+        android:id="@+id/nav_profile"
+        android:icon="@drawable/ic_people"
+        android:title="Profile" />
+
+</menu>

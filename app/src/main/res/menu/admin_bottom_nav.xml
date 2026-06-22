@@ -1,0 +1,21 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_dashboard"
+        android:icon="@drawable/ic_dashboard"
+        android:title="Dashboard" />
+
+    <item
+        android:id="@+id/nav_all_events"
+        android:icon="@drawable/ic_event"
+        android:title="All Events" />
+
+    <item
+        android:id="@+id/nav_add_event"
+        android:icon="@drawable/ic_add"
+        android:title="Add Event" />
+
+    <item
+        android:id="@+id/nav_logout"
+        android:icon="@drawable/ic_logout"
+        android:title="Logout" />
+</menu>
